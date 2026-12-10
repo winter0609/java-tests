@@ -1,0 +1,24 @@
+target/*
+.settings/*
+.classpath
+.project
+.idea
+*.iml
+/target
+
+generated/
+
+# Easier branch switching
+springboot-petclinic-client/
+springboot-petclinic-server/
+
+# Modified for the personal QA adaptation: local credentials and generated evidence.
+.env
+.env.*
+!.env.example
+*.local.properties
+*.local.yml
+*.local.yaml
+/allure-results/
+/allure-report/
+*.log

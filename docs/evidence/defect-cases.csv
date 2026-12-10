@@ -1,0 +1,15 @@
+suite,name,layer,outcome,durationSeconds
+"AuthorizationTest","qaowner must be forbidden from GET /vets","business","failed",6.5572923
+"AuthorizationTest","qaowner must be forbidden from GET /specialties","business","failed",0.3988146
+"AuthorizationTest","qavet must be forbidden from GET /owners","business","failed",0.1849814
+"AuthorizationTest","qavet must be forbidden from GET /pets","business","failed",0.142167399
+"AuthorizationTest","qavet must be forbidden from GET /visits","business","failed",0.1012839
+"AuthorizationTest","qaadmin must be forbidden from GET /owners","business","failed",0.1128171
+"AuthorizationTest","qaadmin must be forbidden from GET /vets","business","failed",0.0859385
+"AuthorizationTest","ownerRoleCannotCreateVeterinaryMetadata()","business","failed",1.0887855
+"RobustnessTest","visitCreationCannotUseAnUnrelatedOwnerInThePath()","business","failed",2.560746801
+"RobustnessTest","documentedTelephoneLengthIsConsistentWithPersistenceValidation()","business","failed",0.1797321
+"RobustnessTest","/owners/not-an-id: noninteger identifier is a client error","business","failed",0.093302501
+"RobustnessTest","/pets/not-an-id: noninteger identifier is a client error","business","failed",0.1549266
+"RobustnessTest","/visits/not-an-id: noninteger identifier is a client error","business","failed",0.077073999
+"RobustnessTest","malformedJsonIsAClientErrorAndDoesNotPersistAnOwner()","business","failed",0.144091399

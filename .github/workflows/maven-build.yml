@@ -1,0 +1,57 @@
+# Modified for the personal QA adaptation: real-HTTP regression and evidence.
+name: Ruichong Cloud Java regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_defect_checks:
+        description: Reproduce unresolved defects (expected failing assertions)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven
+      - name: Run real-HTTP business regression
+        run: mvn -B -ntp -Pqa test
+      - name: Preserve sanitized regression evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: java-quality-regression
+          path: |
+            target/qa-evidence/
+            target/qa-allure-results/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Reproduce unresolved defects separately
+        if: github.event_name == 'workflow_dispatch' && inputs.run_defect_checks
+        continue-on-error: true
+        run: >-
+          mvn -B -ntp -Pqa -Dgroups=defect -Dqa.excludedGroups=none
+          -Dqa.evidence.directory=target/qa-defect-evidence
+          -Dqa.allure.directory=target/qa-defect-allure-results
+          -Dqa.reports.directory=target/qa-defect-surefire-reports test
+      - name: Preserve defect reproduction evidence
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.run_defect_checks
+        uses: actions/upload-artifact@v4
+        with:
+          name: java-quality-defects
+          path: |
+            target/qa-defect-evidence/
+            target/qa-defect-allure-results/
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,732 @@
+{
+  "cases" : [ {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[method:ownerSearchReturnsOnlyMatchingLastNames()]",
+    "durationSeconds" : 9.1865126,
+    "outcome" : "passed",
+    "name" : "ownerSearchReturnsOnlyMatchingLastNames()",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.1601571,
+    "outcome" : "passed",
+    "name" : "GET /owners/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1320236,
+    "outcome" : "passed",
+    "name" : "GET /pets/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.1017969,
+    "outcome" : "passed",
+    "name" : "GET /visits/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.0909955,
+    "outcome" : "passed",
+    "name" : "GET /vets/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.0781791,
+    "outcome" : "passed",
+    "name" : "GET /pettypes/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededDetailsHaveMatchingIdentifiers(java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.0965051,
+    "outcome" : "passed",
+    "name" : "GET /specialties/1: detail identifier matches",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.114957,
+    "outcome" : "passed",
+    "name" : "GET /owners/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.0988825,
+    "outcome" : "passed",
+    "name" : "GET /pets/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.0988105,
+    "outcome" : "passed",
+    "name" : "GET /visits/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.0825783,
+    "outcome" : "passed",
+    "name" : "GET /vets/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.0720777,
+    "outcome" : "passed",
+    "name" : "GET /pettypes/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:unknownIdentifiersReturnNotFound(java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.0528571,
+    "outcome" : "passed",
+    "name" : "GET /specialties/999999: unknown record returns 404",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.1504751,
+    "outcome" : "passed",
+    "name" : "GET /owners: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1188513,
+    "outcome" : "passed",
+    "name" : "GET /pets: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.3674426,
+    "outcome" : "passed",
+    "name" : "GET /visits: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.1640989,
+    "outcome" : "passed",
+    "name" : "GET /vets: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.150465,
+    "outcome" : "passed",
+    "name" : "GET /pettypes: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[test-template:seededListsHaveIdentifiers(java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.2576289,
+    "outcome" : "passed",
+    "name" : "GET /specialties: seeded list contract",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "ApiContractTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.ApiContractTest]/[method:ownerPetLookupRejectsARecordBelongingToAnotherOwner()]",
+    "durationSeconds" : 0.1068117,
+    "outcome" : "passed",
+    "name" : "ownerPetLookupRejectsARecordBelongingToAnotherOwner()",
+    "tags" : [ "smoke" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.1734648,
+    "outcome" : "passed",
+    "name" : "qaowner is allowed to GET /owners",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1235292,
+    "outcome" : "passed",
+    "name" : "qaowner is allowed to GET /pets",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.075065,
+    "outcome" : "passed",
+    "name" : "qaowner is allowed to GET /visits",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.0651633,
+    "outcome" : "passed",
+    "name" : "qaowner is allowed to GET /pettypes",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.1383432,
+    "outcome" : "passed",
+    "name" : "qavet is allowed to GET /vets",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.0687715,
+    "outcome" : "passed",
+    "name" : "qavet is allowed to GET /specialties",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:authorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#7]",
+    "durationSeconds" : 0.0796883,
+    "outcome" : "passed",
+    "name" : "qavet is allowed to GET /pettypes",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.3453215,
+    "outcome" : "passed",
+    "name" : "anonymous POST /owners cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.2762331,
+    "outcome" : "passed",
+    "name" : "anonymous POST /pets cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.1346422,
+    "outcome" : "passed",
+    "name" : "anonymous POST /visits cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.1721753,
+    "outcome" : "passed",
+    "name" : "anonymous POST /vets cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.2201038,
+    "outcome" : "passed",
+    "name" : "anonymous POST /pettypes cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.2727196,
+    "outcome" : "passed",
+    "name" : "anonymous POST /specialties cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousWritesAreRejected(java.lang.String)]/[test-template-invocation:#7]",
+    "durationSeconds" : 0.0921806,
+    "outcome" : "passed",
+    "name" : "anonymous POST /users cannot write",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.0716531,
+    "outcome" : "passed",
+    "name" : "anonymous GET /owners is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.0596458,
+    "outcome" : "passed",
+    "name" : "anonymous GET /pets is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.0655027,
+    "outcome" : "passed",
+    "name" : "anonymous GET /visits is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.0765736,
+    "outcome" : "passed",
+    "name" : "anonymous GET /vets is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.0965454,
+    "outcome" : "passed",
+    "name" : "anonymous GET /pettypes is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:anonymousReadsAreRejected(java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.0896477,
+    "outcome" : "passed",
+    "name" : "anonymous GET /specialties is rejected",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unknownAndDisabledAccountsAreRejected(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.108008,
+    "outcome" : "passed",
+    "name" : "account unknown-account cannot authenticate",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unknownAndDisabledAccountsAreRejected(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.0805803,
+    "outcome" : "passed",
+    "name" : "account qadisabled cannot authenticate",
+    "tags" : [ "authorization" ]
+  }, {
+    "layer" : "business",
+    "suite" : "BusinessLifecycleTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.BusinessLifecycleTest]/[method:aCreatedUserReceivesOnlyItsConfiguredRole()]",
+    "durationSeconds" : 0.8219071,
+    "outcome" : "passed",
+    "name" : "aCreatedUserReceivesOnlyItsConfiguredRole()",
+    "tags" : [ "business" ]
+  }, {
+    "layer" : "business",
+    "suite" : "BusinessLifecycleTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.BusinessLifecycleTest]/[method:unicodeAddressAndLeadingZeroTelephoneArePreserved()]",
+    "durationSeconds" : 0.2878856,
+    "outcome" : "passed",
+    "name" : "unicodeAddressAndLeadingZeroTelephoneArePreserved()",
+    "tags" : [ "business" ]
+  }, {
+    "layer" : "business",
+    "suite" : "BusinessLifecycleTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.BusinessLifecycleTest]/[method:metadataCanBeCreatedUpdatedAndDeletedByVeterinaryRole()]",
+    "durationSeconds" : 0.3933171,
+    "outcome" : "passed",
+    "name" : "metadataCanBeCreatedUpdatedAndDeletedByVeterinaryRole()",
+    "tags" : [ "business" ]
+  }, {
+    "layer" : "business",
+    "suite" : "BusinessLifecycleTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.BusinessLifecycleTest]/[method:registrationConsultationUpdateAndDeletionStayConsistentWithTheDatabase()]",
+    "durationSeconds" : 1.3582135,
+    "outcome" : "passed",
+    "name" : "registrationConsultationUpdateAndDeletionStayConsistentWithTheDatabase()",
+    "tags" : [ "business" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[method:invalidUpdateDoesNotChangeTheExistingOwner()]",
+    "durationSeconds" : 0.2217167,
+    "outcome" : "passed",
+    "name" : "invalidUpdateDoesNotChangeTheExistingOwner()",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.2228528,
+    "outcome" : "passed",
+    "name" : "owner firstName missing: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1047113,
+    "outcome" : "passed",
+    "name" : "owner firstName null: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.1193362,
+    "outcome" : "passed",
+    "name" : "owner firstName empty: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.2489502,
+    "outcome" : "passed",
+    "name" : "owner lastName missing: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.083522,
+    "outcome" : "passed",
+    "name" : "owner lastName null: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.1149752,
+    "outcome" : "passed",
+    "name" : "owner lastName empty: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#7]",
+    "durationSeconds" : 0.1648929,
+    "outcome" : "passed",
+    "name" : "owner address missing: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#8]",
+    "durationSeconds" : 0.22006,
+    "outcome" : "passed",
+    "name" : "owner address null: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#9]",
+    "durationSeconds" : 0.088169,
+    "outcome" : "passed",
+    "name" : "owner address empty: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#10]",
+    "durationSeconds" : 0.1058365,
+    "outcome" : "passed",
+    "name" : "owner city missing: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#11]",
+    "durationSeconds" : 0.1093341,
+    "outcome" : "passed",
+    "name" : "owner city null: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#12]",
+    "durationSeconds" : 0.137285,
+    "outcome" : "passed",
+    "name" : "owner city empty: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#13]",
+    "durationSeconds" : 0.2376849,
+    "outcome" : "passed",
+    "name" : "owner telephone missing: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#14]",
+    "durationSeconds" : 0.0756708,
+    "outcome" : "passed",
+    "name" : "owner telephone null: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:requiredFieldsRejectMissingNullAndEmptyValues(java.lang.String, java.lang.String)]/[test-template-invocation:#15]",
+    "durationSeconds" : 0.0501176,
+    "outcome" : "passed",
+    "name" : "owner telephone empty: reject and do not persist",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:oversizedFieldsAreRejected(java.lang.String, int)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.0895068,
+    "outcome" : "passed",
+    "name" : "owner firstName: reject length above 30",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:oversizedFieldsAreRejected(java.lang.String, int)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.0615867,
+    "outcome" : "passed",
+    "name" : "owner lastName: reject length above 30",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:oversizedFieldsAreRejected(java.lang.String, int)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.0684832,
+    "outcome" : "passed",
+    "name" : "owner address: reject length above 255",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:oversizedFieldsAreRejected(java.lang.String, int)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.0592388,
+    "outcome" : "passed",
+    "name" : "owner city: reject length above 80",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:oversizedFieldsAreRejected(java.lang.String, int)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.0787847,
+    "outcome" : "passed",
+    "name" : "owner telephone: reject length above 20",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:illegalFieldFormatsAreRejected(java.lang.String, java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.0908933,
+    "outcome" : "passed",
+    "name" : "owner firstName: reject illegal format",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:illegalFieldFormatsAreRejected(java.lang.String, java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1569379,
+    "outcome" : "passed",
+    "name" : "owner lastName: reject illegal format",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:illegalFieldFormatsAreRejected(java.lang.String, java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.0717665,
+    "outcome" : "passed",
+    "name" : "owner telephone: reject illegal format",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:visitDescriptionIsRequired(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.0761373,
+    "outcome" : "passed",
+    "name" : "visit description missing is rejected",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:visitDescriptionIsRequired(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.0785177,
+    "outcome" : "passed",
+    "name" : "visit description empty is rejected",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:visitDescriptionIsRequired(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.070155,
+    "outcome" : "passed",
+    "name" : "visit description null is rejected",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:validBoundaryValuesRoundTripThroughTheDatabase(java.lang.String, int)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.1293943,
+    "outcome" : "passed",
+    "name" : "owner firstName: accept documented boundary 30",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:validBoundaryValuesRoundTripThroughTheDatabase(java.lang.String, int)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.126927,
+    "outcome" : "passed",
+    "name" : "owner lastName: accept documented boundary 30",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:validBoundaryValuesRoundTripThroughTheDatabase(java.lang.String, int)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.0902374,
+    "outcome" : "passed",
+    "name" : "owner address: accept documented boundary 255",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:validBoundaryValuesRoundTripThroughTheDatabase(java.lang.String, int)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.1080127,
+    "outcome" : "passed",
+    "name" : "owner city: accept documented boundary 80",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "business",
+    "suite" : "InputValidationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.InputValidationTest]/[test-template:validBoundaryValuesRoundTripThroughTheDatabase(java.lang.String, int)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.1988538,
+    "outcome" : "passed",
+    "name" : "owner telephone: accept documented boundary 10",
+    "tags" : [ "validation" ]
+  }, {
+    "layer" : "test_infrastructure",
+    "suite" : "RunLedgerTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RunLedgerTest]/[method:failuresSkipsAndAbortsAreNotCountedAsSuccesses()]",
+    "durationSeconds" : 0.0449457,
+    "outcome" : "passed",
+    "name" : "failuresSkipsAndAbortsAreNotCountedAsSuccesses()",
+    "tags" : [ "test-infrastructure" ]
+  }, {
+    "layer" : "test_infrastructure",
+    "suite" : "RunLedgerTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RunLedgerTest]/[method:emptyRunsHaveNoInventedPasses()]",
+    "durationSeconds" : 0.0303089,
+    "outcome" : "passed",
+    "name" : "emptyRunsHaveNoInventedPasses()",
+    "tags" : [ "test-infrastructure" ]
+  }, {
+    "layer" : "test_infrastructure",
+    "suite" : "RunLedgerTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RunLedgerTest]/[method:infrastructureChecksAreSeparatedFromBusinessResults()]",
+    "durationSeconds" : 0.0215146,
+    "outcome" : "passed",
+    "name" : "infrastructureChecksAreSeparatedFromBusinessResults()",
+    "tags" : [ "test-infrastructure" ]
+  }, {
+    "layer" : "test_infrastructure",
+    "suite" : "RunLedgerTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RunLedgerTest]/[method:eachInvocationHasOneFinalResult()]",
+    "durationSeconds" : 0.0098827,
+    "outcome" : "passed",
+    "name" : "eachInvocationHasOneFinalResult()",
+    "tags" : [ "test-infrastructure" ]
+  } ],
+  "summary" : {
+    "total" : 82,
+    "passed" : 82,
+    "failed" : 0,
+    "errors" : 0,
+    "skipped" : 0,
+    "aborted" : 0
+  },
+  "layers" : {
+    "business" : {
+      "total" : 78,
+      "passed" : 78,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "test_infrastructure" : {
+      "total" : 4,
+      "passed" : 4,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    }
+  },
+  "suites" : {
+    "ApiContractTest" : {
+      "total" : 20,
+      "passed" : 20,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "AuthorizationTest" : {
+      "total" : 22,
+      "passed" : 22,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "BusinessLifecycleTest" : {
+      "total" : 4,
+      "passed" : 4,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "InputValidationTest" : {
+      "total" : 32,
+      "passed" : 32,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "RunLedgerTest" : {
+      "total" : 4,
+      "passed" : 4,
+      "failed" : 0,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    }
+  },
+  "scope" : "personal Java quality tests; upstream tests excluded",
+  "database" : "isolated HSQLDB in-memory; not MySQL verification",
+  "finishedAtUtc" : "2026-12-10T12:09:32.647032100Z",
+  "wallSeconds" : 58.1636586,
+  "excludedTags" : "defect"
+}

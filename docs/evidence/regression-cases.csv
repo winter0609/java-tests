@@ -1,0 +1,83 @@
+suite,name,layer,outcome,durationSeconds
+"ApiContractTest","ownerSearchReturnsOnlyMatchingLastNames()","business","passed",9.1865126
+"ApiContractTest","GET /owners/1: detail identifier matches","business","passed",0.1601571
+"ApiContractTest","GET /pets/1: detail identifier matches","business","passed",0.1320236
+"ApiContractTest","GET /visits/1: detail identifier matches","business","passed",0.1017969
+"ApiContractTest","GET /vets/1: detail identifier matches","business","passed",0.0909955
+"ApiContractTest","GET /pettypes/1: detail identifier matches","business","passed",0.0781791
+"ApiContractTest","GET /specialties/1: detail identifier matches","business","passed",0.0965051
+"ApiContractTest","GET /owners/999999: unknown record returns 404","business","passed",0.114957
+"ApiContractTest","GET /pets/999999: unknown record returns 404","business","passed",0.0988825
+"ApiContractTest","GET /visits/999999: unknown record returns 404","business","passed",0.0988105
+"ApiContractTest","GET /vets/999999: unknown record returns 404","business","passed",0.0825783
+"ApiContractTest","GET /pettypes/999999: unknown record returns 404","business","passed",0.0720777
+"ApiContractTest","GET /specialties/999999: unknown record returns 404","business","passed",0.0528571
+"ApiContractTest","GET /owners: seeded list contract","business","passed",0.1504751
+"ApiContractTest","GET /pets: seeded list contract","business","passed",0.1188513
+"ApiContractTest","GET /visits: seeded list contract","business","passed",0.3674426
+"ApiContractTest","GET /vets: seeded list contract","business","passed",0.1640989
+"ApiContractTest","GET /pettypes: seeded list contract","business","passed",0.150465
+"ApiContractTest","GET /specialties: seeded list contract","business","passed",0.2576289
+"ApiContractTest","ownerPetLookupRejectsARecordBelongingToAnotherOwner()","business","passed",0.1068117
+"AuthorizationTest","qaowner is allowed to GET /owners","business","passed",0.1734648
+"AuthorizationTest","qaowner is allowed to GET /pets","business","passed",0.1235292
+"AuthorizationTest","qaowner is allowed to GET /visits","business","passed",0.075065
+"AuthorizationTest","qaowner is allowed to GET /pettypes","business","passed",0.0651633
+"AuthorizationTest","qavet is allowed to GET /vets","business","passed",0.1383432
+"AuthorizationTest","qavet is allowed to GET /specialties","business","passed",0.0687715
+"AuthorizationTest","qavet is allowed to GET /pettypes","business","passed",0.0796883
+"AuthorizationTest","anonymous POST /owners cannot write","business","passed",0.3453215
+"AuthorizationTest","anonymous POST /pets cannot write","business","passed",0.2762331
+"AuthorizationTest","anonymous POST /visits cannot write","business","passed",0.1346422
+"AuthorizationTest","anonymous POST /vets cannot write","business","passed",0.1721753
+"AuthorizationTest","anonymous POST /pettypes cannot write","business","passed",0.2201038
+"AuthorizationTest","anonymous POST /specialties cannot write","business","passed",0.2727196
+"AuthorizationTest","anonymous POST /users cannot write","business","passed",0.0921806
+"AuthorizationTest","anonymous GET /owners is rejected","business","passed",0.0716531
+"AuthorizationTest","anonymous GET /pets is rejected","business","passed",0.0596458
+"AuthorizationTest","anonymous GET /visits is rejected","business","passed",0.0655027
+"AuthorizationTest","anonymous GET /vets is rejected","business","passed",0.0765736
+"AuthorizationTest","anonymous GET /pettypes is rejected","business","passed",0.0965454
+"AuthorizationTest","anonymous GET /specialties is rejected","business","passed",0.0896477
+"AuthorizationTest","account unknown-account cannot authenticate","business","passed",0.108008
+"AuthorizationTest","account qadisabled cannot authenticate","business","passed",0.0805803
+"BusinessLifecycleTest","aCreatedUserReceivesOnlyItsConfiguredRole()","business","passed",0.8219071
+"BusinessLifecycleTest","unicodeAddressAndLeadingZeroTelephoneArePreserved()","business","passed",0.2878856
+"BusinessLifecycleTest","metadataCanBeCreatedUpdatedAndDeletedByVeterinaryRole()","business","passed",0.3933171
+"BusinessLifecycleTest","registrationConsultationUpdateAndDeletionStayConsistentWithTheDatabase()","business","passed",1.3582135
+"InputValidationTest","invalidUpdateDoesNotChangeTheExistingOwner()","business","passed",0.2217167
+"InputValidationTest","owner firstName missing: reject and do not persist","business","passed",0.2228528
+"InputValidationTest","owner firstName null: reject and do not persist","business","passed",0.1047113
+"InputValidationTest","owner firstName empty: reject and do not persist","business","passed",0.1193362
+"InputValidationTest","owner lastName missing: reject and do not persist","business","passed",0.2489502
+"InputValidationTest","owner lastName null: reject and do not persist","business","passed",0.083522
+"InputValidationTest","owner lastName empty: reject and do not persist","business","passed",0.1149752
+"InputValidationTest","owner address missing: reject and do not persist","business","passed",0.1648929
+"InputValidationTest","owner address null: reject and do not persist","business","passed",0.22006
+"InputValidationTest","owner address empty: reject and do not persist","business","passed",0.088169
+"InputValidationTest","owner city missing: reject and do not persist","business","passed",0.1058365
+"InputValidationTest","owner city null: reject and do not persist","business","passed",0.1093341
+"InputValidationTest","owner city empty: reject and do not persist","business","passed",0.137285
+"InputValidationTest","owner telephone missing: reject and do not persist","business","passed",0.2376849
+"InputValidationTest","owner telephone null: reject and do not persist","business","passed",0.0756708
+"InputValidationTest","owner telephone empty: reject and do not persist","business","passed",0.0501176
+"InputValidationTest","owner firstName: reject length above 30","business","passed",0.0895068
+"InputValidationTest","owner lastName: reject length above 30","business","passed",0.0615867
+"InputValidationTest","owner address: reject length above 255","business","passed",0.0684832
+"InputValidationTest","owner city: reject length above 80","business","passed",0.0592388
+"InputValidationTest","owner telephone: reject length above 20","business","passed",0.0787847
+"InputValidationTest","owner firstName: reject illegal format","business","passed",0.0908933
+"InputValidationTest","owner lastName: reject illegal format","business","passed",0.1569379
+"InputValidationTest","owner telephone: reject illegal format","business","passed",0.0717665
+"InputValidationTest","visit description missing is rejected","business","passed",0.0761373
+"InputValidationTest","visit description empty is rejected","business","passed",0.0785177
+"InputValidationTest","visit description null is rejected","business","passed",0.070155
+"InputValidationTest","owner firstName: accept documented boundary 30","business","passed",0.1293943
+"InputValidationTest","owner lastName: accept documented boundary 30","business","passed",0.126927
+"InputValidationTest","owner address: accept documented boundary 255","business","passed",0.0902374
+"InputValidationTest","owner city: accept documented boundary 80","business","passed",0.1080127
+"InputValidationTest","owner telephone: accept documented boundary 10","business","passed",0.1988538
+"RunLedgerTest","failuresSkipsAndAbortsAreNotCountedAsSuccesses()","test_infrastructure","passed",0.0449457
+"RunLedgerTest","emptyRunsHaveNoInventedPasses()","test_infrastructure","passed",0.0303089
+"RunLedgerTest","infrastructureChecksAreSeparatedFromBusinessResults()","test_infrastructure","passed",0.0215146
+"RunLedgerTest","eachInvocationHasOneFinalResult()","test_infrastructure","passed",0.0098827

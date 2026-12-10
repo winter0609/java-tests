@@ -1,0 +1,156 @@
+{
+  "cases" : [ {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 6.5572923,
+    "outcome" : "failed",
+    "name" : "qaowner must be forbidden from GET /vets",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.3988146,
+    "outcome" : "failed",
+    "name" : "qaowner must be forbidden from GET /specialties",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.1849814,
+    "outcome" : "failed",
+    "name" : "qavet must be forbidden from GET /owners",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#4]",
+    "durationSeconds" : 0.142167399,
+    "outcome" : "failed",
+    "name" : "qavet must be forbidden from GET /pets",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#5]",
+    "durationSeconds" : 0.1012839,
+    "outcome" : "failed",
+    "name" : "qavet must be forbidden from GET /visits",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#6]",
+    "durationSeconds" : 0.1128171,
+    "outcome" : "failed",
+    "name" : "qaadmin must be forbidden from GET /owners",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[test-template:unauthorizedRoleMatrix(java.lang.String, java.lang.String)]/[test-template-invocation:#7]",
+    "durationSeconds" : 0.0859385,
+    "outcome" : "failed",
+    "name" : "qaadmin must be forbidden from GET /vets",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "AuthorizationTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.AuthorizationTest]/[method:ownerRoleCannotCreateVeterinaryMetadata()]",
+    "durationSeconds" : 1.0887855,
+    "outcome" : "failed",
+    "name" : "ownerRoleCannotCreateVeterinaryMetadata()",
+    "tags" : [ "authorization", "defect" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[method:visitCreationCannotUseAnUnrelatedOwnerInThePath()]",
+    "durationSeconds" : 2.560746801,
+    "outcome" : "failed",
+    "name" : "visitCreationCannotUseAnUnrelatedOwnerInThePath()",
+    "tags" : [ "defect", "robustness" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[method:documentedTelephoneLengthIsConsistentWithPersistenceValidation()]",
+    "durationSeconds" : 0.1797321,
+    "outcome" : "failed",
+    "name" : "documentedTelephoneLengthIsConsistentWithPersistenceValidation()",
+    "tags" : [ "defect", "robustness" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[test-template:nonintegerIdentifiersAreClientErrors(java.lang.String)]/[test-template-invocation:#1]",
+    "durationSeconds" : 0.093302501,
+    "outcome" : "failed",
+    "name" : "/owners/not-an-id: noninteger identifier is a client error",
+    "tags" : [ "defect", "robustness" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[test-template:nonintegerIdentifiersAreClientErrors(java.lang.String)]/[test-template-invocation:#2]",
+    "durationSeconds" : 0.1549266,
+    "outcome" : "failed",
+    "name" : "/pets/not-an-id: noninteger identifier is a client error",
+    "tags" : [ "defect", "robustness" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[test-template:nonintegerIdentifiersAreClientErrors(java.lang.String)]/[test-template-invocation:#3]",
+    "durationSeconds" : 0.077073999,
+    "outcome" : "failed",
+    "name" : "/visits/not-an-id: noninteger identifier is a client error",
+    "tags" : [ "defect", "robustness" ]
+  }, {
+    "layer" : "business",
+    "suite" : "RobustnessTest",
+    "id" : "[engine:junit-jupiter]/[class:org.springframework.samples.petclinic.quality.RobustnessTest]/[method:malformedJsonIsAClientErrorAndDoesNotPersistAnOwner()]",
+    "durationSeconds" : 0.144091399,
+    "outcome" : "failed",
+    "name" : "malformedJsonIsAClientErrorAndDoesNotPersistAnOwner()",
+    "tags" : [ "defect", "robustness" ]
+  } ],
+  "summary" : {
+    "total" : 14,
+    "passed" : 0,
+    "failed" : 14,
+    "errors" : 0,
+    "skipped" : 0,
+    "aborted" : 0
+  },
+  "layers" : {
+    "business" : {
+      "total" : 14,
+      "passed" : 0,
+      "failed" : 14,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    }
+  },
+  "suites" : {
+    "AuthorizationTest" : {
+      "total" : 8,
+      "passed" : 0,
+      "failed" : 8,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    },
+    "RobustnessTest" : {
+      "total" : 6,
+      "passed" : 0,
+      "failed" : 6,
+      "errors" : 0,
+      "skipped" : 0,
+      "aborted" : 0
+    }
+  },
+  "scope" : "personal Java quality tests; upstream tests excluded",
+  "database" : "isolated HSQLDB in-memory; not MySQL verification",
+  "finishedAtUtc" : "2026-12-10T11:59:31.587269500Z",
+  "wallSeconds" : 47.0531402,
+  "excludedTags" : "none"
+}
